@@ -6,9 +6,9 @@ I build practical **AI tools for freelancers, shops and small businesses** — t
 
 | Project | What it does |
 |---|---|
-| [ai-agent-skills-small-business](https://github.com/akramfaisal969-gif/ai-agent-skills-small-business) | Ready-to-use AI agent skills: WhatsApp sales replies (English / Roman Urdu), SEO blogs, social media, invoices, product descriptions and lead qualification |
-| [ai-content-automation-toolkit](https://github.com/akramfaisal969-gif/ai-content-automation-toolkit) | Python CLI that generates product descriptions, captions, SEO outlines, WhatsApp replies and invoice reminders — with AI or offline templates |
-| [seo-audit-mcp-server](https://github.com/akramfaisal969-gif/seo-audit-mcp-server) | Technical SEO audit tool as a CLI and MCP server for AI agents, with a 0–100 score and plain-English fixes |
+| [ai-agent-skills-small-business](https://github.com/faisal-agent-skills/ai-agent-skills-small-business) | Ready-to-use AI agent skills: WhatsApp sales replies (English / Roman Urdu), SEO blogs, social media, invoices, product descriptions and lead qualification |
+| [ai-content-automation-toolkit](https://github.com/faisal-agent-skills/ai-content-automation-toolkit) | Python CLI that generates product descriptions, captions, SEO outlines, WhatsApp replies and invoice reminders — with AI or offline templates |
+| [seo-audit-mcp-server](https://github.com/faisal-agent-skills/seo-audit-mcp-server) | Technical SEO audit tool as a CLI and MCP server for AI agents, with a 0–100 score and plain-English fixes |
 
 ## 🛠️ What I work with
 
